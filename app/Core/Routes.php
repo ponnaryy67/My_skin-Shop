@@ -37,7 +37,7 @@ class Router {
 
         if (!isset($this->routes[$method][$uri])) {
             http_response_code(404);
-            echo '404 - page Not found';
+            echo '404 - page Not found<br><small>' . htmlspecialchars($method . ' ' . $uri) . '</small>';
             return;
         }
 

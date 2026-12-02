@@ -112,7 +112,7 @@ function getSettingValue(array $settings, string $key): string {
                 <span>My Wishlist</span>
             </a>
         
-            <a href="<?= BASE_URL ?>/customer/my-feedback" class="nav-item">
+            <a href="<?= BASE_URL ?>/customer/my-feedbacks" class="nav-item">
                 <i class="fas fa-comments"></i>
                 <span>My Feedback</span>
             </a>

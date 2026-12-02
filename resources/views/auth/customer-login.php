@@ -23,7 +23,7 @@ function e($value): string
 
         body {
             min-height: 100vh;
-            background: #8200DC;
+            background: #b071dd;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -47,7 +47,7 @@ function e($value): string
         .logo-icon {
             width: 60px;
             height: 60px;
-            background: #8200DC;
+            background: #b071dd;
             border-radius: 16px;
             display: flex;
             align-items: center;
@@ -102,7 +102,7 @@ function e($value): string
         }
 
         .form-group input:focus {
-            border-color: #8200DC;
+            border-color: #b071dd;
             background: #fff;
             box-shadow: 0 0 0 4px rgba(130, 0, 220, 0.1);
         }
@@ -117,7 +117,7 @@ function e($value): string
         .btn-login {
             width: 100%;
             padding: 14px;
-            background: #8200DC;
+            background: #b071dd;
             color: white;
             border: none;
             border-radius: 10px;
@@ -154,12 +154,13 @@ function e($value): string
             <h2>Customer Login</h2>
         </div>
 
-        <?php if (!empty($_SESSION['error'])): ?>
-            <div class="alert alert-error">
-                <i class="fas fa-circle-exclamation"></i>
-                <?= htmlspecialchars($_SESSION['error']) ?>
+        <?php if (!empty($_SESSION['success'])): ?>
+            <div class="alert alert-success"
+                style="background:#d1fae5;color:#0f8a62;border:1px solid #a7ecd0;padding:12px 16px;border-radius:10px;font-size:14px;font-weight:600;margin-bottom:16px;">
+                <i class="fas fa-check-circle"></i>
+                <?= htmlspecialchars($_SESSION['success']) ?>
             </div>
-            <?php unset($_SESSION['error']); ?>
+            <?php unset($_SESSION['success']); ?>
         <?php endif; ?>
 
         <form method="POST" action="<?= BASE_URL ?>/customer/login">

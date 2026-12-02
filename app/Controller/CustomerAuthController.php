@@ -5,7 +5,7 @@ class CustomerAuthController extends Controller
     // បង្ហាញ Form Login
     public function showLogin()
     {
-        // ប្រសិនបើ Login រួចហើយ ឱ្យទៅ Dashboard
+      
         if (!empty($_SESSION['customer_id'])) {
             header('Location: ' . BASE_URL . '/');
             exit;
@@ -116,10 +116,14 @@ class CustomerAuthController extends Controller
 
     // Logout
     public function logout()
-    {
-        session_unset();
-        session_destroy();
-        header('Location: ' . BASE_URL . '/customer/login');
-        exit;
-    }
+{
+    $_SESSION = [];                 // clear the customer's data
+    session_regenerate_id(true);    // new session, old one is deleted
+    $_SESSION['success'] = 'You have been logged out successfully.';
+
+    header('Location: ' . BASE_URL . '/customer/login');
+    exit;
 }
+
+}
+

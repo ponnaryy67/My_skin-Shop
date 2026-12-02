@@ -23,7 +23,7 @@ function e($value): string
 
         body {
             min-height: 100vh;
-            background: #8200DC;
+            background: #b071dd;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -47,7 +47,7 @@ function e($value): string
         .logo-icon {
             width: 60px;
             height: 60px;
-            background: #8200DC;
+            background: #b071dd;
             border-radius: 16px;
             display: flex;
             align-items: center;
@@ -102,7 +102,7 @@ function e($value): string
         }
 
         .form-group input:focus {
-            border-color: #8200DC;
+            border-color: #b071dd;
             background: #fff;
             box-shadow: 0 0 0 4px rgba(130, 0, 220, 0.1);
         }
@@ -117,7 +117,7 @@ function e($value): string
         .btn-register {
             width: 100%;
             padding: 14px;
-            background: #8200DC;
+            background: #b071dd ;
             color: white;
             border: none;
             border-radius: 10px;
